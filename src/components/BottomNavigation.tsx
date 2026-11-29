@@ -192,7 +192,7 @@ export function BottomNavigation({
               styles.activeBar,
               {
                 marginTop: s(5.5),
-                width: s(106),
+                width: s(68),
                 height: s(4),
                 borderRadius: s(2),
               },
@@ -219,7 +219,7 @@ export function BottomNavigation({
               styles.activeBar,
               {
                 marginTop: s(5.5),
-                width: s(106),
+                width: s(68),
                 height: s(4),
                 borderRadius: s(2),
               },
@@ -280,3 +280,4 @@ const styles = StyleSheet.create({
     backgroundColor: 'transparent',
   },
 });
+
