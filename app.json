@@ -18,10 +18,12 @@
     },
     "android": {
       "package": "com.nazra.marketplace",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/android-icon-foreground.png"
       },
+      "permissions": [],
       "predictiveBackGestureEnabled": false
     },
     "web": {
