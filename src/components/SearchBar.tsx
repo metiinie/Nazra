@@ -69,7 +69,7 @@ export function SearchBar({
             styles.input,
             {
               marginLeft: s(10),
-              fontSize: s(17),
+              fontSize: s(15),
             },
           ]}
           returnKeyType="search"

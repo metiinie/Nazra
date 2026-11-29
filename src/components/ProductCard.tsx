@@ -86,7 +86,7 @@ export function ProductCard({ product, selected = false, onPress }: ProductCardP
         <Text
           style={[
             styles.price,
-            { fontSize: s(18.5), lineHeight: s(22.5) },
+            { fontSize: s(15), lineHeight: s(20) },
           ]}
           numberOfLines={1}
         >
@@ -97,11 +97,11 @@ export function ProductCard({ product, selected = false, onPress }: ProductCardP
           style={[
             styles.name,
             {
-              marginTop: s(3.5),
-              paddingRight: s(16),
-              fontSize: s(15.4),
-              lineHeight: s(18.8),
-              minHeight: s(37.6),
+              marginTop: s(2),
+              paddingRight: s(10),
+              fontSize: s(13.5),
+              lineHeight: s(18),
+              minHeight: s(36),
             },
           ]}
           numberOfLines={2}
@@ -109,12 +109,12 @@ export function ProductCard({ product, selected = false, onPress }: ProductCardP
           {product.name}
         </Text>
 
-        <View style={[styles.locationRow, { marginTop: s(6.5) }]}>
-          <LocationPinSvg size={s(13)} />
+        <View style={[styles.locationRow, { marginTop: s(5) }]}>
+          <LocationPinSvg size={s(12)} />
           <Text
             style={[
               styles.locationText,
-              { marginLeft: s(4.5), fontSize: s(12.8) },
+              { marginLeft: s(3.5), fontSize: s(11.5) },
             ]}
             numberOfLines={1}
           >
@@ -122,22 +122,22 @@ export function ProductCard({ product, selected = false, onPress }: ProductCardP
           </Text>
         </View>
 
-        <View style={[styles.bottomRow, { marginTop: s(8.5) }]}>
+        <View style={[styles.bottomRow, { marginTop: s(7) }]}>
           <View
             style={[
               styles.conditionBadge,
               {
-                paddingHorizontal: s(12.5),
-                paddingVertical: s(3.8),
-                borderRadius: s(12),
+                paddingHorizontal: s(11),
+                paddingVertical: s(3),
+                borderRadius: s(11),
               },
             ]}
           >
-            <Text style={[styles.conditionText, { fontSize: s(12.8) }]}>
+            <Text style={[styles.conditionText, { fontSize: s(11.5) }]}>
               {product.condition}
             </Text>
           </View>
-          <FacetedDiamondSvg size={s(22)} />
+          <FacetedDiamondSvg size={s(21)} />
         </View>
       </View>
     </Pressable>
@@ -173,11 +173,12 @@ const styles = StyleSheet.create({
   },
   price: {
     fontFamily: FONTS.bold,
+    fontStyle: 'italic',
     color: '#EF7D1A',
     includeFontPadding: false,
   },
   name: {
-    fontFamily: FONTS.medium,
+    fontFamily: FONTS.semiBold,
     color: COLORS.primaryText,
     includeFontPadding: false,
   },
@@ -187,8 +188,8 @@ const styles = StyleSheet.create({
   },
   locationText: {
     flex: 1,
-    fontFamily: FONTS.medium,
-    color: '#1E3D6E',
+    fontFamily: FONTS.regular,
+    color: '#6B7280',
     includeFontPadding: false,
   },
   bottomRow: {

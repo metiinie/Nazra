@@ -38,7 +38,7 @@ export function CatalogSection({
       <View style={[styles.headerRow, { marginBottom: s(9), paddingRight: s(3) }]}>
         <View style={styles.titleLeft}>
           <CatalogGridBadgeSvg size={s(24)} />
-          <Text style={[styles.title, { marginLeft: s(10), fontSize: s(22.5) }]}>
+          <Text style={[styles.title, { marginLeft: s(10), fontSize: s(19) }]}>
             Catalog
           </Text>
         </View>
@@ -50,8 +50,8 @@ export function CatalogSection({
           accessibilityRole="button"
           accessibilityLabel="See all catalog"
         >
-          <Text style={[styles.seeAllText, { fontSize: s(16) }]}>See all</Text>
-          <Ionicons name="arrow-forward" size={s(16)} color="#E57A1E" />
+          <Text style={[styles.seeAllText, { fontSize: s(14) }]}>See all</Text>
+          <Ionicons name="arrow-forward" size={s(14)} color="#E57A1E" />
         </Pressable>
       </View>
 
@@ -81,7 +81,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   title: {
-    fontFamily: FONTS.bold,
+    fontFamily: FONTS.extraBold,
     color: COLORS.primaryText,
     includeFontPadding: false,
   },
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   seeAllText: {
-    fontFamily: FONTS.medium,
+    fontFamily: FONTS.semiBold,
     color: '#E57A1E',
     includeFontPadding: false,
   },

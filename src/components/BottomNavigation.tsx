@@ -184,7 +184,7 @@ export function BottomNavigation({
           accessibilityLabel="Home መነሻ"
         >
           <HomeNavIcon active={isHome} size={s(34)} />
-          <Text style={[styles.tabLabel, { marginTop: s(3), fontSize: s(17.5) }]}>
+          <Text style={[styles.tabLabel, { marginTop: s(3), fontSize: s(13) }]}>
             መነሻ
           </Text>
           <View
@@ -211,7 +211,7 @@ export function BottomNavigation({
           accessibilityLabel="Catalog ማውጫ"
         >
           <GridNavIcon active={isCatalog} size={s(31)} />
-          <Text style={[styles.tabLabel, { marginTop: s(3.5), fontSize: s(17.5) }]}>
+          <Text style={[styles.tabLabel, { marginTop: s(3.5), fontSize: s(13) }]}>
             ማውጫ
           </Text>
           <View

@@ -31,7 +31,7 @@ export function ProductSection({ onPressSeeAll }: ProductSectionProps) {
               backgroundColor: COLORS.primaryOrange,
             }}
           />
-          <Text style={[styles.title, { marginLeft: s(11), fontSize: s(22.5) }]}>
+          <Text style={[styles.title, { marginLeft: s(11), fontSize: s(19) }]}>
             Products
           </Text>
         </View>
@@ -43,8 +43,8 @@ export function ProductSection({ onPressSeeAll }: ProductSectionProps) {
           accessibilityRole="button"
           accessibilityLabel="See all products"
         >
-          <Text style={[styles.seeAllText, { fontSize: s(16) }]}>See all</Text>
-          <Ionicons name="arrow-forward" size={s(16)} color="#E57A1E" />
+          <Text style={[styles.seeAllText, { fontSize: s(14) }]}>See all</Text>
+          <Ionicons name="arrow-forward" size={s(14)} color="#E57A1E" />
         </Pressable>
       </View>
     </View>
@@ -62,7 +62,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   title: {
-    fontFamily: FONTS.bold,
+    fontFamily: FONTS.extraBold,
     color: COLORS.primaryText,
     includeFontPadding: false,
   },
@@ -72,7 +72,7 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   seeAllText: {
-    fontFamily: FONTS.medium,
+    fontFamily: FONTS.semiBold,
     color: '#E57A1E',
     includeFontPadding: false,
   },

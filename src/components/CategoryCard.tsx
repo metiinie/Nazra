@@ -50,7 +50,7 @@ export function CategoryCard({
         <Text
           style={[
             styles.label,
-            { fontSize: s(11.8), lineHeight: s(13.6) },
+            { fontSize: s(11.5), lineHeight: s(13.5) },
             selected && styles.labelSelected,
           ]}
           numberOfLines={2}
@@ -88,13 +88,13 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   label: {
-    fontFamily: FONTS.medium,
+    fontFamily: FONTS.semiBold,
     color: COLORS.primaryText,
     textAlign: 'center',
     includeFontPadding: false,
   },
   labelSelected: {
-    fontFamily: FONTS.bold,
+    fontFamily: FONTS.extraBold,
     color: COLORS.primaryNavy,
   },
 });

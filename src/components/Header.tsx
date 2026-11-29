@@ -57,7 +57,7 @@ export function Header({
             <Text
               style={[
                 styles.amharicBrand,
-                { fontSize: s(30), lineHeight: s(33), letterSpacing: s(0.6) },
+                { fontSize: s(27), lineHeight: s(30), letterSpacing: s(0.4) },
               ]}
             >
               ናዝራ
@@ -65,7 +65,7 @@ export function Header({
             <Text
               style={[
                 styles.latinBrand,
-                { fontSize: s(16.5), letterSpacing: s(1.1), marginTop: -s(1) },
+                { fontSize: s(14.5), letterSpacing: s(1.4), marginTop: -s(1) },
               ]}
             >
               NAZRA
